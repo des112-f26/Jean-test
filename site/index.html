@@ -1499,6 +1499,10 @@ html body.focus-live #focus[data-state="break"] .actions .btn{background:rgba(14
 .cy-night{background:radial-gradient(90% 45% at 50% 0%,rgba(40,60,140,.22),transparent 70%),rgba(4,6,16,.9)!important}
 #focus:is([data-state="watering"],[data-state="break"]) .tframe{opacity:0!important;transition:opacity 1.2s}
 
+/* ===== v21: the Today flower is a little smaller (about 85%), scaled about the centre of its orbit ring; the ring shrinks with it ===== */
+#today.px .px-poster .flower-stage{transform:scale(.85)!important;transform-origin:46.5% 52%!important}
+#today .px-orbit{width:104%}
+
 /* ===== site: on a desktop the app sits at exactly 390x844 on a plain white page (easy to restyle later) ===== */
 @media (min-width:521px){
   :root{--frame-h:844px;--app-h:844px;--page-bg:#ffffff}
